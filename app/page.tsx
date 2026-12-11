@@ -43,7 +43,7 @@ export default async function Page() {
         </div>
         <h1>{user ? (name ? `Welcome, ${name}` : 'Welcome back') : 'Next.js + Postgres Auth Starter'}</h1>
         {!user && <p>Sign in or create an account with your email and password.</p>}
-        <p aria-label="Application version">Release v2</p>
+        <p aria-label="Application version">this is ajelloul Relase</p>
       </main>
     </div>
   );
